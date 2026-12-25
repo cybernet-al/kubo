@@ -5,8 +5,8 @@
 <h1 align="center">Kubo</h1>
 
 <p align="center">
-  <b>Sales, stock and reports in one place</b><br>
-  <i>Shitje, sasi dhe raporte në një vend</i>
+  <b>One platform for your stock and daily sales</b><br>
+  <i>Një platformë e vetme për stokun dhe shitjet e përditshme</i>
 </p>
 
 <p align="center">
@@ -74,7 +74,9 @@ Your provider sets up linked PCs, Google Drive backups and restoring a backup.
 
 Kubo is commercial software and needs a license key from your provider. Some keys need the internet when you activate them and at least once every 30 days. This page holds the installers; the source code is not public.
 
-Found a problem? [Open an issue](https://github.com/cybernet-al/kubo/issues). Issues are public, so please leave out license keys, passwords and customer data.
+Questions, a license key or help: [info@cybernet.al](mailto:info@cybernet.al)
+
+Found a problem? You can also [open an issue](https://github.com/cybernet-al/kubo/issues). Issues are public, so please leave out license keys, passwords and customer data.
 
 ---
 
@@ -131,4 +133,10 @@ Shitësi juaj konfiguron PC-të e lidhura dhe kopjet rezervë në Google Drive, 
 
 Kubo është program me pagesë dhe kërkon çelës licence nga shitësi juaj. Disa çelësa kërkojnë internet gjatë aktivizimit dhe të paktën një herë në 30 ditë. Kjo faqe përmban instaluesit; kodi burimor nuk është publik.
 
-Keni një problem? [Na shkruani këtu](https://github.com/cybernet-al/kubo/issues). Mesazhet janë publike, prandaj mos shkruani çelësa licence, fjalëkalime ose të dhëna klientësh.
+Pyetje, çelës licence ose ndihmë: [info@cybernet.al](mailto:info@cybernet.al)
+
+Keni një problem? Mund të na shkruani [edhe këtu](https://github.com/cybernet-al/kubo/issues). Mesazhet janë publike, prandaj mos shkruani çelësa licence, fjalëkalime ose të dhëna klientësh.
+
+---
+
+© 2026 Cybernet.al
