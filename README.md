@@ -45,6 +45,8 @@ You need 64-bit Windows 10 or 11 and a license key.
 2. Run it. Windows may warn about an unknown publisher. If you downloaded the file from this page, choose **More info**, then **Run anyway**.
 3. Connect the PC to the internet, enter your license key and create the admin account.
 
+Kubo was called CyberStock before version 0.13.0. The update replaces it and keeps your data.
+
 ### Connect more PCs
 
 Every PC needs Kubo and a license. One key can cover several PCs, if your license allows it. Do this on the first screen after the license key, before an account is created:
@@ -54,8 +56,6 @@ Every PC needs Kubo and a license. One key can cover several PCs, if your licens
 3. Keep Kubo open on the main PC while the others sync.
 
 Is Kubo already in use on these PCs? Then your provider connects them.
-
-Kubo was called CyberStock before version 0.13.0. The update replaces it and keeps your data.
 
 ### Updates
 
@@ -117,6 +117,8 @@ Ju duhet Windows 10 ose 11 (64-bit) dhe një çelës licence.
 2. Hapeni. Windows mund të paralajmërojë për botues të panjohur. Nëse e keni shkarkuar nga kjo faqe, zgjidhni **More info**, pastaj **Run anyway**.
 3. Lidheni PC-në me internetin, shkruani çelësin e licencës dhe krijoni llogarinë e administratorit.
 
+Para versionit 0.13.0 Kubo quhej CyberStock. Përditësimi e zëvendëson dhe i ruan të dhënat.
+
 ### Lidhja e disa PC-ve
 
 Çdo PC duhet të ketë Kubo-n dhe një licencë. Një çelës mund të vlejë për disa PC, nëse e lejon licenca juaj. Bëjeni këtë në ekranin e parë pas çelësit të licencës, para se të krijohet një llogari:
@@ -126,8 +128,6 @@ Ju duhet Windows 10 ose 11 (64-bit) dhe një çelës licence.
 3. Mbajeni Kubo-n të hapur në PC-në kryesore kur sinkronizohen të tjerat.
 
 E përdorni tashmë Kubo-n në këto PC? Atëherë lidhjen e bën shitësi juaj.
-
-Para versionit 0.13.0 Kubo quhej CyberStock. Përditësimi e zëvendëson dhe i ruan të dhënat.
 
 ### Përditësimet
 
